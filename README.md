@@ -94,7 +94,8 @@ docs/              wiring guide, software setup and images
 
 The KM100 design builds on the [Motorized Kinematic Mount (MKM)](https://github.com/totesalaz/MKM) by L. J. Salazar-Serrano and co-authors, described in [How to automate a kinematic mount using a 3D printed Arduino-based system](https://arxiv.org/abs/1803.06429). The idea of one plate that carries both motors and hangs on the knobs is theirs. The motors, attachment and electronics here are different.
 
-- **`hardware/km100/`** is under [GPL-3.0](hardware/km100/LICENSE), the same license as MKM.
-- **Everything else** is under the [MIT License](LICENSE).
+Copyright (c) 2026 Robert Miller. Parts of the KM100 design are based on MKM, copyright its authors.
+
+The whole project is under the [GNU General Public License v3.0](LICENSE), the same license as MKM. You are free to use, print, change and even sell it. If you pass on your own version, it must stay under GPL-3.0, with its editable design files. It comes with no warranty.
 
 This project is not affiliated with Thorlabs. KC1T, KM100 and CP33 are Thorlabs product names.

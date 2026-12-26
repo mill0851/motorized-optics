@@ -1,6 +1,8 @@
 # Motorized KM100: build guide
 
-Two N20 gearmotors turn the two knobs of a Thorlabs KM100. The design builds on [MKM](https://github.com/totesalaz/MKM) by L. J. Salazar-Serrano and co-authors, and this folder is under [GPL-3.0](LICENSE) like MKM.
+Two N20 gearmotors turn the two knobs of a Thorlabs KM100. The design builds on [MKM](https://github.com/totesalaz/MKM) by L. J. Salazar-Serrano and co-authors.
+
+> **Changed from MKM, December 2026, by Robert Miller:** redrawn in Fusion for N20 gearmotors with encoders instead of 28BYJ-48 steppers. The gearboxes now sit in pockets in the plate, the adapters hold their set screws with steel nuts, and one side slides so the knobs can sit at different depths. Like MKM, it is under [GPL-3.0](../../LICENSE).
 
 > The parts have been checked in CAD but not printed or tested yet. Print one adapter first and try it on a knob, a motor shaft and a square nut.
 
