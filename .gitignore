@@ -1,0 +1,8 @@
+# Fusion and slicer leftovers
+*.f3z
+*.gcode
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
