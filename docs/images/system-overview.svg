@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 640" width="1400" height="640" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="System overview: computer, NodeMCU, driver, motors, mount and detector in two feedback loops"><title>System overview: computer, NodeMCU, driver, motors, mount and detector in two feedback loops</title><rect width="1400" height="640" fill="#fff"/>
+<rect x="412" y="40" width="968" height="318" rx="18" fill="#eef4ff" stroke="none" stroke-width="0"/>
+<text x="896" y="72" font-size="16" font-weight="700" fill="#0a5cff" text-anchor="middle" >Inner loop: drives each motor to its target position</text>
+<rect x="30" y="110" width="230" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="145.0" y="156.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >Computer</text>
+<text x="145.0" y="178.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >scores the reading,</text>
+<text x="145.0" y="198.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >picks the next move</text>
+<rect x="440" y="110" width="230" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="555.0" y="156.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >NodeMCU</text>
+<text x="555.0" y="178.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >position control and</text>
+<text x="555.0" y="198.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >encoder counting</text>
+<rect x="800" y="110" width="210" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="905.0" y="166.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >TB6612FNG</text>
+<text x="905.0" y="188.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >dual motor driver</text>
+<rect x="1130" y="110" width="230" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="1245.0" y="156.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >2× N20 gearmotor</text>
+<text x="1245.0" y="178.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >each with a</text>
+<text x="1245.0" y="198.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >hall encoder</text>
+<rect x="1130" y="460" width="230" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="1245.0" y="506.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >Optical mount</text>
+<text x="1245.0" y="528.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >KM100 or KC1T,</text>
+<text x="1245.0" y="548.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >two motorized knobs</text>
+<rect x="30" y="460" width="230" height="120" rx="10" fill="#fff" stroke="#14171c" stroke-width="2"/>
+<text x="145.0" y="506.0" font-size="19" font-weight="700" fill="#14171c" text-anchor="middle" >Detector</text>
+<text x="145.0" y="528.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >USB power meter,</text>
+<text x="145.0" y="548.0" font-size="15" font-weight="400" fill="#555c68" text-anchor="middle" >spectrometer or camera</text>
+<path d="M260 150L426.0 150.0" fill="none" stroke="#5b6270" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440 150L426.0 157.0L426.0 143.0Z" fill="#5b6270"/>
+<text x="336" y="139" font-size="15" font-weight="600" fill="#5b6270" text-anchor="middle" >target (knob turns)</text>
+<path d="M440 192L274.0 192.0" fill="none" stroke="#5b6270" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260 192L274.0 185.0L274.0 199.0Z" fill="#5b6270"/>
+<text x="336" y="216" font-size="15" font-weight="600" fill="#5b6270" text-anchor="middle" >position, volts</text>
+<text x="336" y="175" font-size="15" font-weight="600" fill="#555c68" text-anchor="middle" >USB serial</text>
+<path d="M670 170L786.0 170.0" fill="none" stroke="#0a5cff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800 170L786.0 177.0L786.0 163.0Z" fill="#0a5cff"/>
+<text x="735" y="158" font-size="15" font-weight="600" fill="#0a5cff" text-anchor="middle" >PWM</text>
+<path d="M1010 170L1116.0 170.0" fill="none" stroke="#c25a00" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1130 170L1116.0 177.0L1116.0 163.0Z" fill="#c25a00"/>
+<text x="1070" y="158" font-size="15" font-weight="600" fill="#c25a00" text-anchor="middle" >power</text>
+<path d="M1185 230L1185 310L590 310L590.0 244.0" fill="none" stroke="#00804f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 230L597.0 244.0L583.0 244.0Z" fill="#00804f"/>
+<text x="888" y="334" font-size="15" font-weight="600" fill="#00804f" text-anchor="middle" >encoder pulses</text>
+<path d="M1290 230L1290.0 446.0" fill="none" stroke="#14171c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1290 460L1283.0 446.0L1297.0 446.0Z" fill="#14171c"/>
+<text x="1278" y="412" font-size="15" font-weight="600" fill="#14171c" text-anchor="end" >turns the knobs</text>
+<path d="M1130 540L274.0 540.0" fill="none" stroke="#d9201a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260 540L274.0 533.0L274.0 547.0Z" fill="#d9201a"/>
+<text x="695" y="566" font-size="15" font-weight="600" fill="#d9201a" text-anchor="middle" >light</text>
+<path d="M145 460L145.0 244.0" fill="none" stroke="#5b6270" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 230L152.0 244.0L138.0 244.0Z" fill="#5b6270"/>
+<text x="157" y="350" font-size="15" font-weight="600" fill="#5b6270" text-anchor="start" >reading (USB)</text>
+<path d="M260 490L500 490L500.0 244.0" fill="none" stroke="#cc1476" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+<path d="M500 230L507.0 244.0L493.0 244.0Z" fill="#cc1476"/>
+<text x="512" y="480" font-size="15" font-weight="600" fill="#cc1476" text-anchor="start" >analog reading to A0 (optional)</text>
+<text x="840" y="416" font-size="16" font-weight="700" fill="#14171c" text-anchor="middle" >Outer loop: measure the light, move the knobs, repeat</text>
+<text x="30" y="622" font-size="15" font-weight="400" fill="#555c68" text-anchor="start" >How the finished system is meant to work. The code is still being developed.</text>
+</svg>
